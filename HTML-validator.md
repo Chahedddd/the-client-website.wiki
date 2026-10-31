@@ -42,7 +42,7 @@ Warning: Section lacks heading. Consider using h2-h6 elements to [add identifyin
 
 From line 53, column 9; to line 53, column 38
 
->↩        <section class="menu-blokken">
+>       <section class="menu-blokken">
 
 
 ***
