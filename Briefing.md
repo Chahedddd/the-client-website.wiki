@@ -29,6 +29,3 @@ Aandachtspunt: toegankelijkheid.
 
 ### Communicatie
 Via e-mail naar de heer P.F. Buis (NVK), die het doorgeeft aan Lotte V.L. (kinderarts). Daarnaast komt er een Teams-groep.
-
-### Koppeling
-De applicatie krijgt een koppeling met de agenda van de NVK.
